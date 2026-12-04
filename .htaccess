@@ -11,6 +11,13 @@ AddType font/woff2 .woff2
 RewriteCond %{HTTP_HOST} ^www\.impertech\.cl$ [NC]
 RewriteRule ^(.*)$ https://impertech.cl/$1 [R=301,L]
 
+# /index.html es la misma portada: una sola URL
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?]
+RewriteRule ^index\.html$ / [R=301,L]
+
+# Página propia para direcciones que no existen
+ErrorDocument 404 /404.html
+
 # Caché del navegador: imágenes, íconos y fuentes por 1 año; HTML siempre fresco
 <IfModule mod_expires.c>
   ExpiresActive On
@@ -28,4 +35,10 @@ RewriteRule ^(.*)$ https://impertech.cl/$1 [R=301,L]
 # Compresión de texto
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/xml application/xml
+</IfModule>
+
+# Cabeceras de seguridad básicas
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Strict-Transport-Security "max-age=31536000"
 </IfModule>

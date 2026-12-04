@@ -39,7 +39,7 @@
 <link rel="canonical" href="https://impertech.cl/">
 <meta property="og:title" content="Impermeabilización de techos y filtraciones — Impertech">
 <meta property="og:description" content="Membrana asfáltica para techos, terrazas y cubiertas. Sin parches, garantía escrita de hasta 5 años. Todo Chile.">
-<meta property="og:url" content="https://impertech.cl">
+<meta property="og:url" content="https://impertech.cl/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CL">
 <meta property="og:image" content="https://impertech.cl/img/og-impertech.jpg">
@@ -319,7 +319,8 @@ a{text-decoration:none;color:inherit;}
 .hero-copy{flex:999 1 520px;min-width:0;}
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(240,90,40,0.12);border:1px solid rgba(240,90,40,0.4);color:var(--orange);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:2px;margin-bottom:24px;}
 .hero-badge svg{width:14px;height:14px;fill:none;stroke:var(--orange);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
-h1{font-family:'Barlow Condensed','BC Fallback',sans-serif;font-weight:900;font-size:80px;line-height:.93;text-transform:uppercase;color:#fff;letter-spacing:-1.5px;margin-bottom:24px;}
+h1{font-size:inherit;font-weight:inherit;margin:0;}
+.h1-main{display:block;font-family:'Barlow Condensed','BC Fallback',sans-serif;font-weight:900;font-size:80px;line-height:.93;text-transform:uppercase;color:#fff;letter-spacing:-1.5px;margin-bottom:24px;}
 h1 .accent{color:var(--orange);}
 .hero-sub{font-size:17px;color:rgba(240,237,230,0.82);line-height:1.6;max-width:520px;margin-bottom:32px;}
 .hero-stats{display:flex;flex-wrap:wrap;gap:28px;list-style:none;}
@@ -368,7 +369,7 @@ h1 .accent{color:var(--orange);}
   .btn-nav{padding:0;width:44px;justify-content:center;}
   .btn-nav .btn-nav-txt{display:none;}
   .hero-in{padding:36px 20px 28px;gap:28px;}
-  h1{font-size:50px;letter-spacing:-1px;}
+  .h1-main{font-size:50px;letter-spacing:-1px;}
   .hero-sub{font-size:15px;margin-bottom:22px;}
   .hero-badge{font-size:10px;letter-spacing:1.6px;padding:5px 11px;margin-bottom:16px;}
   .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
@@ -429,7 +430,7 @@ h2.section-title{font-family:'Barlow Condensed','BC Fallback',sans-serif;font-we
 .comp-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;}
 .comp-grid--3{grid-template-columns:repeat(3,minmax(0,1fr));}
 .serv-grid .comp-card .tag{padding-top:14px;}
-@media(max-width:480px){h1{font-size:clamp(34px,10.4vw,50px);overflow-wrap:anywhere;}}
+@media(max-width:480px){.h1-main{font-size:clamp(34px,10.4vw,50px);overflow-wrap:anywhere;}}
 .comp-card{background:var(--navy);border:1px solid rgba(240,237,230,.08);border-radius:2px;padding:28px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s;}
 .comp-card:hover{border-color:rgba(240,90,40,.55);transform:translateY(-2px);}
 .comp-card .ico-box{margin-bottom:20px;}
@@ -726,8 +727,7 @@ footer a:focus-visible{outline:2px solid var(--orange);outline-offset:3px;}
     <div class="hero-shade"></div>
     <div class="hero-in">
       <div class="hero-copy">
-        <div class="hero-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/></svg>Impermeabilización profesional · Todo Chile</div>
-        <h1>Tu techo no debería <span class="accent">filtrar más.</span></h1>
+        <h1><span class="hero-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/></svg>Impermeabilización de techos · Todo Chile</span><span class="h1-main">Tu techo no debería <span class="accent">filtrar más.</span></span></h1>
         <p class="hero-sub">Impermeabilizamos techos, terrazas, baños, piscinas y subterráneos. Elegimos el sistema correcto — membrana asfáltica de origen italiano, poliuretano o inyección — y lo instalamos con equipo propio. Sin parches. Garantía de hasta 5 años.</p>
         <ul class="hero-stats">
           <li><span class="hs-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></svg></span><span><span class="hs-num">+500</span><span class="hs-label">Obras del equipo</span></span></li>
