@@ -29,6 +29,7 @@
 
 ## Guías
 
+- [Detección de filtraciones con cámara termográfica](https://impertech.cl/blog/deteccion-de-filtraciones-camara-termografica.html)
 - [Cuánto cuesta impermeabilizar un techo por m² en Chile](https://impertech.cl/blog/cuanto-cuesta-impermeabilizar-techo-m2-chile.html)
 - [Membrana líquida vs. membrana asfáltica](https://impertech.cl/blog/membrana-liquida-vs-membrana-asfaltica.html)
 - [Cuánto dura una membrana asfáltica en Santiago](https://impertech.cl/blog/duracion-membrana-asfaltica-santiago.html)

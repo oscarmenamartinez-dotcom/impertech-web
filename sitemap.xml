@@ -113,4 +113,11 @@
     <changefreq>monthly</changefreq>
   </url>
 
+  <url>
+    <loc>https://impertech.cl/blog/deteccion-de-filtraciones-camara-termografica.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+
 </urlset>
